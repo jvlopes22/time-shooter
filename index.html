@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Time Shooter</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.162/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.162/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+  <div id="hud">
+    <div id="hp">HP: <span id="hp-val">100</span></div>
+    <div id="ammo">Ammo: <span id="ammo-val">∞</span></div>
+    <div id="msg"></div>
+  </div>
+
+  <script type="module" src="./src/boot.js"></script>
+</body>
+</html>

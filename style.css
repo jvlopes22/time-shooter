@@ -1,0 +1,4 @@
+html,body { margin:0; padding:0; height:100%; overflow:hidden; background:#111; }
+canvas { display:block; width:100vw; height:100vh; }
+#hud { position: fixed; left:16px; top:16px; color:#fff; font-family: Arial, sans-serif; z-index:10; }
+#msg { margin-top:8px; font-size:20px; color:#ff6666; }
